@@ -2,16 +2,19 @@
 
 A [Vencord](https://vencord.dev) plugin. A rotating custom status with live placeholders that pauses while you play a real game.
 
-Go to Settings → Vencord → Plugins → BetterRPC and write one status per line: `Game name | first line | second line`. Turn off the built-in CustomRPC plugin first.
+Go to Settings → Vencord → Plugins → BetterRPC and build your statuses in the visual editor. Turn off the built-in CustomRPC plugin first.
 
 🇧🇷 [Leia em português](#português)
 
 ## Features
 
-- Several statuses that **rotate automatically** (every 30 s by default, minimum 15 s)
-- **Live placeholders**: `{song}` (Spotify), `{server}`, `{channel}`, `{voice}`, `{friends}` online, `{servers}`, `{time}`, `{date}`, `{uptime}`
+- **Visual editor**: each status is a card with its own type, texts, **big and small image**, hover texts, **two buttons** and time on screen, plus a **live preview**
+- Statuses **rotate automatically** (in order or shuffled); 📌 pins one right away and `/rpcnext` skips to the next
+- **Live placeholders**: `{song}`, `{artist}`, `{server}`, `{channel}`, `{voice}`, `{friends}` online, `{servers}`, `{time}`, `{date}`, `{uptime}`, `{username}`
+- **Image placeholders**: `{avatar}`, `{servericon}` and `{cover}` (Spotify album art) change with what you're doing
+- Reorder, duplicate, turn statuses on/off, export and import them as JSON
 - **Pauses while you play** a detected game, so your real game shows instead
-- Playing / Listening / Watching / Competing, elapsed time options, an optional image and button
+- Old one-line-per-status setups are migrated automatically
 
 ## Installation
 
@@ -28,7 +31,7 @@ Third-party plugins need Vencord built from source ([official guide](https://doc
 
 Plugin para o [Vencord](https://vencord.dev). Um status personalizado que alterna sozinho, com variáveis ao vivo, e pausa quando você abre um jogo de verdade.
 
-Vá em Configurações → Vencord → Plugins → BetterRPC e escreva um status por linha: `Nome do jogo | primeira linha | segunda linha`. Desative antes o plugin CustomRPC.
+Vá em Configurações → Vencord → Plugins → BetterRPC e monte seus status no editor visual: cada um tem tipo, textos, imagem grande e pequena (pode ser `{avatar}`, `{servericon}` ou `{cover}` da música), dois botões, tempo na tela e uma prévia ao vivo. Use 📌 para fixar um status e `/rpcnext` para pular. Desative antes o plugin CustomRPC.
 
 ### Instalação
 
